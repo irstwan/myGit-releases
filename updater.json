@@ -1,15 +1,15 @@
 {
-  "version": "0.1.57",
-  "notes": "Release v0.1.57",
-  "pub_date": "2026-11-30T06:26:43Z",
+  "version": "0.1.58",
+  "notes": "Release v0.1.58",
+  "pub_date": "2026-11-30T07:42:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakw3VDVqRml3cFhyMGkxM2hXUlVnTk9ZYUpybHIxY2FyRzllSS9uWHVQTm9GRjlLb2grRFVvK2tzSDNHeDBoUzhOV3VjeVlwanZBS2xJWWZ1dEJucmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE5OTk2CWZpbGU6bXlHaXQuYXBwLnRhci5negpSU3Z6MVgyMllSdjBraDRxVmZZaGhVT09MdFBLVHZnRTJleG9vdnUyeVRnbVozMUtQaGxNSmY3SWU1dnVsMzZjVjJBUG5VQVZCamNsWnhsQkxkMHdBdz09Cg==",
-      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.57/myGit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakdSblloQWt4UUZXRFRhaEExRkdQUytwRVFNMzJ4QUtWUHlsb2tkS2labktpODVGNXBxbkExTFRnM25XVERVUkpqSTZPbGZKY2hncjZsTkJ4VElFUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NTMyCWZpbGU6bXlHaXQuYXBwLnRhci5negpacXlVM3lCRXBTUlpGZGxzZndRdjBzSzRzTnEyQnZiWUlpMXUyRzB0Ky9qNk9SRWNIUUo1emltcHRHdDM5N1h0TFhLT3IvYTBhczNxVkhrcmlzTHpCdz09Cg==",
+      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.58/myGit.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakw3VDVqRml3cFhyMGkxM2hXUlVnTk9ZYUpybHIxY2FyRzllSS9uWHVQTm9GRjlLb2grRFVvK2tzSDNHeDBoUzhOV3VjeVlwanZBS2xJWWZ1dEJucmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE5OTk2CWZpbGU6bXlHaXQuYXBwLnRhci5negpSU3Z6MVgyMllSdjBraDRxVmZZaGhVT09MdFBLVHZnRTJleG9vdnUyeVRnbVozMUtQaGxNSmY3SWU1dnVsMzZjVjJBUG5VQVZCamNsWnhsQkxkMHdBdz09Cg==",
-      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.57/myGit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakdSblloQWt4UUZXRFRhaEExRkdQUytwRVFNMzJ4QUtWUHlsb2tkS2labktpODVGNXBxbkExTFRnM25XVERVUkpqSTZPbGZKY2hncjZsTkJ4VElFUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NTMyCWZpbGU6bXlHaXQuYXBwLnRhci5negpacXlVM3lCRXBTUlpGZGxzZndRdjBzSzRzTnEyQnZiWUlpMXUyRzB0Ky9qNk9SRWNIUUo1emltcHRHdDM5N1h0TFhLT3IvYTBhczNxVkhrcmlzTHpCdz09Cg==",
+      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.58/myGit.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakZvYTBmY0oxaUJUT3RYeEV3MlNtVHdtTzlmVHZ6Tm4zdEFJcmNiQVZOUytBS3hINUEyU3VmWDhldHhHK0FZZTZxc0Urd1ZJUDBXd0hCN2V2VVBnU2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE5Mjk2CWZpbGU6bXlHaXRfMC4xLjU3X3g2NC1zZXR1cC5leGUKZWFsMk5RNjNYeHpPWGRJYyt2d3IyRHA0UVBQK0NpNldKblN2UWc3VU9sWDV1eE9FdEoxeDBFdkpWNzBFWUFnaVJocmJjaWFMRFlFMHowOVV6MzNjQkE9PQo=",
