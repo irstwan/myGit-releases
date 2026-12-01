@@ -1,14 +1,14 @@
 {
   "version": "0.1.61",
   "notes": "Release v0.1.61",
-  "pub_date": "2026-12-01T07:47:04Z",
+  "pub_date": "2026-12-01T07:56:32Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakVmSUNJNlFra2pjV3ZWeU9TWmNuZGhtdGxKS3FnR3pTRU9XaVlSbUpSalVxdldkc1ZZSGV2OWFWRnRDTTRVaWp2dWdLZUh6K2JOVDhMZlhqclZuU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA5NDk5CWZpbGU6bXlHaXQuYXBwLnRhci5negovYTFUN2JvRjVJUys1RGpRWStTN3FDaUx4RzNvQ0pPT1NZT2Jac3FDQ0xnakxsdXI5ZGtDSWVORkFlL0t6K3pJMlBkSTlpU1RXZGR6S3N6bisybEtEdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakpqU0wxTTBCWlEvdk9rS2Rxc0orazhnNDF3NXRXSU43VUlYNi9QQ1VwTkJxSkVQN3FDRTZ1alR5VTFjK2FlTDlOYk1QZ2k2ZnNoRS9PVUxCdUl6QndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTExNzg0CWZpbGU6bXlHaXQuYXBwLnRhci5negpNY0xqaEs5ZUs0VGp0S1NzNUlJeHNMZkJpcnBqWE9VRVlra2NlVUlqK2IwUTVTTjhHdnVCdk1ZczRPblVMRWxxdFMyWlVVZmpoZkwrbUVLUkpZbXBBQT09Cg==",
       "url": "https://github.com/irstwan/myGit/releases/download/v0.1.61/myGit.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakVmSUNJNlFra2pjV3ZWeU9TWmNuZGhtdGxKS3FnR3pTRU9XaVlSbUpSalVxdldkc1ZZSGV2OWFWRnRDTTRVaWp2dWdLZUh6K2JOVDhMZlhqclZuU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA5NDk5CWZpbGU6bXlHaXQuYXBwLnRhci5negovYTFUN2JvRjVJUys1RGpRWStTN3FDaUx4RzNvQ0pPT1NZT2Jac3FDQ0xnakxsdXI5ZGtDSWVORkFlL0t6K3pJMlBkSTlpU1RXZGR6S3N6bisybEtEdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakpqU0wxTTBCWlEvdk9rS2Rxc0orazhnNDF3NXRXSU43VUlYNi9QQ1VwTkJxSkVQN3FDRTZ1alR5VTFjK2FlTDlOYk1QZ2k2ZnNoRS9PVUxCdUl6QndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTExNzg0CWZpbGU6bXlHaXQuYXBwLnRhci5negpNY0xqaEs5ZUs0VGp0S1NzNUlJeHNMZkJpcnBqWE9VRVlra2NlVUlqK2IwUTVTTjhHdnVCdk1ZczRPblVMRWxxdFMyWlVVZmpoZkwrbUVLUkpZbXBBQT09Cg==",
       "url": "https://github.com/irstwan/myGit/releases/download/v0.1.61/myGit.app.tar.gz"
     },
     "windows-x86_64": {
