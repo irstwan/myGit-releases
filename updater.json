@@ -1,7 +1,7 @@
 {
   "version": "0.1.61",
   "notes": "Release v0.1.61",
-  "pub_date": "2026-12-01T07:18:25Z",
+  "pub_date": "2026-12-01T07:47:04Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakVmSUNJNlFra2pjV3ZWeU9TWmNuZGhtdGxKS3FnR3pTRU9XaVlSbUpSalVxdldkc1ZZSGV2OWFWRnRDTTRVaWp2dWdLZUh6K2JOVDhMZlhqclZuU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA5NDk5CWZpbGU6bXlHaXQuYXBwLnRhci5negovYTFUN2JvRjVJUys1RGpRWStTN3FDaUx4RzNvQ0pPT1NZT2Jac3FDQ0xnakxsdXI5ZGtDSWVORkFlL0t6K3pJMlBkSTlpU1RXZGR6S3N6bisybEtEdz09Cg==",
@@ -12,8 +12,8 @@
       "url": "https://github.com/irstwan/myGit/releases/download/v0.1.61/myGit.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakZNN3Zzc2xIR3FldVpCSFlrNUUyaTVpdHE1ZnFyQlNSRWY1bDJ5cXJEdnFHZHZtY01OMi9wLzVNUmczVDJDR2hESXJTdjJtbzVhLzd0WFdpUUl6TmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1OTU1CWZpbGU6bXlHaXRfMC4xLjU5X3g2NC1zZXR1cC5leGUKdEJ4MHJqTGpBTUlRNDFUUHN6VU1GQThwRDBiR3NTZitqSi9KZjdtRS9TU25xN3ZQWGpqMnA3L2FKR1NPb2JjLzMvTGhVcXVZL0Zwa0FHOGgvNk1vQXc9PQo=",
-      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.59/myGit_0.1.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ3JwVUFwSXIyakM2SlZFNVorQktKblowb2pORjdidDRIN3VtankvOUd5ODQ0VkFqa1hZVmZ3NGdGY21BNVhNOHM4a0xCeTllQ3BmUWpoWHVKUVo5TlV1c2pRVHN4UndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTExMjE4CWZpbGU6bXlHaXRfMC4xLjYxX3g2NC1zZXR1cC5leGUKQVhUQjYvaEdHdGxRdSs0SEFacU1McEdtV1dINjVnaytycmJURm9QRlE4eDJtZUF1eEEwNTZleEN2M1pZWVEwVkFQVnNTK1ZZM0VFUlBCRUtBYUcxQnc9PQo=",
+      "url": "https://github.com/irstwan/myGit/releases/download/v0.1.61/myGit_0.1.61_x64-setup.exe"
     }
   }
 }
